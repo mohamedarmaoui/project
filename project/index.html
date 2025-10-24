@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed El Armaoui - Fachinformatiker Anwendungsentwicklung</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4; 
+            color: #808080; 
+        }
+
+        :root {
+            --pastel-blue: #A8D8EA;
+            --pastel-purple: #D6A4FC;
+            --pastel-yellow: #FFFACD;
+            --pastel-white: #FFFFFF;
+            --pastel-pink: #FFE5EC;
+        }
+        header {
+            background-color: var(--pastel-blue);
+            color: rgb(0, 0, 0);
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: rgb(0, 0, 0);
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: var(--pastel-purple);
+        }
+
+        section {
+            padding: 50px 20px;
+            margin: 20px auto;
+            max-width: 1200px;
+            background-color: white;
+            border: 2px solid var(--pastel-purple);
+            border-radius: 10px;
+        }
+
+        h1, h2 {
+            color: black;
+        }
+
+        h1 {
+            font-size: 2.5em;
+        }
+
+        h2 {
+            font-size: 2em;
+            border-bottom: 2px solid var(--pastel-purple);
+            padding-bottom: 10px;
+        }
+
+        #home {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        #home img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 4px solid var(--pastel-purple);
+            margin-bottom: 20px;
+        }
+
+        .section-content {
+            line-height: 1.6;
+        }
+
+        .skill {
+            margin: 10px 0;
+        }
+
+        .skill-bar {
+            background-color: white;
+            height: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .skill-level {
+            background-color: var(--pastel-blue);
+            height: 100%;
+            transition: width 0.5s ease-in-out;
+        }
+
+        .project {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid var(--pastel-blue);
+            border-radius: 10px;
+        }
+
+        .project img {
+            width: 100%;
+            max-width: 50px;
+            height: auto;
+            border: 2px solid var(--pastel-purple);
+            border-radius: 5px;
+        }
+
+
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        input, textarea {
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid darkslategray;
+            border-radius: 5px;
+            background-color: #ffffff;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: darkcyan;
+        }
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            header, section {
+                padding: 10px;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            #home {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mohamed El Armaoui</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+            <a href="#languages">Sprachen</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <img src="oussama.jpg" alt="Mohamed El Armaoui">
+            <h2>Fachinformatiker</h2>
+            <p>Motivierter und lernbereiter Bewerber mit einem B2 Niveau in Deutsch und soliden Grundkenntnissen in Webentwicklung. Zielstrebig auf der Suche nach einer Ausbildung als Fachinformatiker, um meine technischen Fähigkeiten weiterzuentwickeln und im IT-Bereich Fuß zu fassen.</p>
+        </section>
+
+        <section id="about">
+            <h2>Über Mich</h2>
+            <div class="section-content">
+                <p>Ich bin Mohamed El Armaoui, derzeit in Marokko ansässig. Mit hoher Lernbereitschaft und Motivation strebe ich danach, meine Kenntnisse in der IT zu vertiefen. Meine Stärken umfassen analytisches Denkvermögen, Teamfähigkeit, Zuverlässigkeit und ein starkes Interesse an neuen Technologien.</p>
+                <h3>Fähigkeiten und Zertifikate</h3>
+                <p>IT-Kenntnisse: Programmiersprachen wie HTML, CSS, PHP, JavaScript; Datenbankgrundlagen, responsives Webdesign; Tools wie Agile Methoden, MS Office (zertifiziert), Git (Basis).</p>
+                <h3>Interessen</h3>
+                <p>Ich habe ein starkes Interesse an neuen Technologien und der Weiterentwicklung in der Webentwicklung.</p>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Berufserfahrung</h2>
+            <div class="section-content">
+                <h3>Kassierer bei Cashplus (Fquih Ben Salah)</h3>
+                <p>Durchführung von Transaktionen und Datenpflege; Kundenbetreuung und organisatorische Aufgaben.</p>
+                <h3>Praktikum als Webentwickler bei ORMVAT</h3>
+                <p>Entwicklung einer Website zur Unterstützung interner Prozesse; Anwendung von HTML, CSS, PHP und JavaScript; Zusammenarbeit mit IT-Team bei technischen Anforderungen.</p>
+            </div>
+        </section>
+        <section id="languages">
+            <h2>Sprachen</h2>
+                <ul>
+                    <li>Arabisch: Muttersprache</li>
+                    <li>Deutsch: B2</li>
+                    <li>English: B2</li>
+                    <li>Französisch: B1</li>
+                </ul>
+        </section>
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>Projekte</h2>
+            <div class="section-content">
+                <div class="project">
+                    <h3>Persönliche Website</h3>
+                    <img src="placeholder-project1.png" alt="Persönliche Website">
+                    <p>Entwicklung einer eigenen Website mit HTML/CSS zur praktischen Anwendung von Web-Design Grundlagen.</p>
+                </div>
+                <div class="project">
+                    <h3>To-do-Liste</h3>
+                    <img src="placeholder-project2.png" alt="To-do-Liste">
+                    <p>Webanwendung zur Aufgabenverwaltung mit dynamischer Benutzeroberfläche.</p>
+                </div>
+                <div class="project">
+                    <h3>Einfacher Sales-Tracker</h3>
+                    <img src="placeholder-project3.png" alt="Sales-Tracker">
+                    <p>Erstellung eines grundlegenden Tools zur Analyse und Visualisierung von Verkaufsdaten mit Python und Excel (aktuell in Arbeit).</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Bildung</h2>
+            <div class="section-content">
+                <h3>Diplom in Full-Stack Webentwicklung</h3>
+                <p>2021 – 2023, Diploma im Bereich Webentwicklung (Frontend & Backend), inklusive HTML, CSS, JavaScript, PHP, Laravel u.a.</p>
+                <h3>Einjähriges Studium der Physik und Chemie</h3>
+                <p>Universität, Marokko, 2020 – 2021.</p>
+                <h3>Baccalauréat – Fachrichtung Physik und Chemie</h3>
+                <p>Marokko, Abschlussjahr: 2020.</p>
+            </div>
+        </section>
+        <section id="skills">
+            <h2>Fähigkeiten</h2>
+            <div class="section-content">
+                <div class="skill">
+                    <p>HTML/CSS (Fortgeschritten)</p>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>PHP/JavaScript (Grundkenntnisse)</p>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 60%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>Agile Methoden (Grundlagen)</p>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 50%;"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>Microsoft Office</p>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 70%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Kontakt</h2>
+            <div class="section-content">
+                <p>Telefon: +212603650787</p>
+                <p>Email: armaoui35@gmail.com</p>
+                <p>Aktueller Wohnsitz: Marokko</p>
+                <h3>Social Media</h3>
+                <a href="https://github.com/mohamed-el-armaoui" style="color: darkblue;">GitHub</a>
+                <form id="contact-form">
+                    <input type="text" id="name" placeholder="Ihr Name" required>
+                    <input type="email" id="email" placeholder="Ihre Email" required>
+                    <textarea id="message" placeholder="Ihre Nachricht" rows="5" required></textarea>
+                    <button type="submit">Nachricht senden</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2023 Mohamed El Armaoui. Alle Rechte vorbehalten.
+    </footer>
+
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            event.preventDefault(); 
+            alert('Vielen Dank für Ihre Nachricht! Ich melde mich bald bei Ihnen.');
+        });
+    </script>
+</body>
+</html>
